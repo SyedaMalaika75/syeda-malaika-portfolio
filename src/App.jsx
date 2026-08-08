@@ -496,7 +496,14 @@ function App() {
               rel="noopener noreferrer"
             >
               LinkedIn <ExternalIcon />
-            </a>
+            </a><a
+  className="button secondary"
+  href="https://calendly.com/mulaikasyedar/30min"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  Book a Meeting <ExternalIcon />
+</a>
           </div>
         </section>
       </main>
